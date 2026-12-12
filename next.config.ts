@@ -2,17 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "cdn.sanity.io",
-      },
-      {
-        protocol: "https",
-        hostname: "lastfm.freetls.fastly.net",
-      },
-    ],
+    loader: "custom",
+    loaderFile: "./lib/sanity-image-loader.ts",
   },
   async redirects() {
     return [

@@ -74,11 +74,12 @@ export default function LinksPage() {
       <div className="m-auto flex w-full max-w-xl flex-col items-center px-6 text-center">
         <div className="relative h-20 w-20 overflow-hidden rounded-full border border-black/10 dark:border-white/10">
           <Image
-            src="/info-portrait-dennis-cortes.jpeg"
+            src="/links-portrait-dennis-cortes.webp"
             alt="Dennis Cortes"
             fill
             className="object-cover object-top-right"
             sizes="64px"
+            unoptimized
           />
         </div>
 

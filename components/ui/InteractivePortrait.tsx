@@ -392,6 +392,7 @@ export default function InteractivePortrait({ src, alt, className }: Interactive
           fill
           className="object-cover object-top opacity-0"
           sizes="(max-width: 1024px) 100vw, 340px"
+          unoptimized
         />
         <canvas
           ref={canvasRef}

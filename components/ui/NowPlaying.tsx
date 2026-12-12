@@ -54,6 +54,7 @@ export default function NowPlaying() {
               fill
               className="object-cover"
               sizes="28px"
+              unoptimized
             />
           ) : (
             <div className="flex h-full w-full items-center justify-center text-white/60">
